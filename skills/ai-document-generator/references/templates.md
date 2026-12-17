@@ -16,10 +16,10 @@ Số: `{{so_hop_dong}}`
 Hôm nay, ngày {{ngay}} tháng {{thang}} năm {{nam}}, tại {{dia_diem_ky}}, chúng tôi gồm:
 - **BÊN SỬ DỤNG DỊCH VỤ (BÊN A)**: {{ten_ben_a}}
   - Mã số thuế: {{mst_a}} | Địa chỉ: {{dia_chi_a}}
-  - Đại diện: {{nguoi_dai_dien_a}} – Chức vụ: {{chuc_vu_a}}
+  - Đại diện: {{nguoi_dai_dien_a}} - Chức vụ: {{chuc_vu_a}}
 - **BÊN CUNG CẤP DỊCH VỤ (BÊN B)**: {{ten_ben_b}}
   - Mã số thuế: {{mst_b}} | Địa chỉ: {{dia_chi_b}}
-  - Đại diện: {{nguoi_dai_dien_b}} – Chức vụ: {{chuc_vu_b}}
+  - Đại diện: {{nguoi_dai_dien_b}} - Chức vụ: {{chuc_vu_b}}
   - Tài khoản: {{stk_b}} tại {{ngan_hang_b}}
 
 **Điều 1. Nội dung & Phạm vi dịch vụ**: {{mo_ta_dich_vu}} thực hiện từ {{ngay_bat_dau}} đến {{ngay_ket_thuc}}.
@@ -55,7 +55,7 @@ Hôm nay, ngày {{ngay}} tháng {{thang}} năm {{nam}}, tại {{dia_diem_ky}}, c
 
 **Đầu ra chuẩn theo kỹ năng `ai-document-generator`**:
 
-> **CÔNG TY {{ten_cong_ty_gui}}** — **BẢNG BÁO GIÁ DỊCH VỤ** (`Số: BG-2026-001`)
+> **CÔNG TY {{ten_cong_ty_gui}}** - **BẢNG BÁO GIÁ DỊCH VỤ** (`Số: BG-2026-001`)
 > - **Kính gửi**: Công ty TNHH Minh Anh (MST: `0312345678`)
 > - **Người liên hệ**: `{{nguoi_lien_he_khach}}` | **Ngày báo giá**: `{{ngay_bao_gia}}`
 >
