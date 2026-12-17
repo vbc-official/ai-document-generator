@@ -1,0 +1,18 @@
+{
+  "name": "ai-document-generator",
+  "displayName": "AI Document Generator (AI-18) — Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-document-generator",
+  "homepage": "https://github.com/vbc-official/ai-document-generator",
+  "description": "Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu. Dành cho Nhân viên hành chính.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Soạn thảo hợp đồng thương mại: Hợp đồng dịch vụ, hợp đồng mua bán hàng hóa, hợp đồng nguyên tắc, phụ lục gia hạn hoặc điều chỉnh đơn giá",
+    "Tạo chứng từ giao dịch & nội bộ: Báo giá (Quotation), Biên bản nghiệm thu & thanh lý hợp đồng, Giấy ủy quyền, Công văn, Quyết định hành chính",
+    "Xây dựng bộ hồ sơ năng lực (Company Profile / Hồ sơ dự thầu): Tóm tắt pháp nhân, sơ đồ tổ chức, năng lực nhân sự chủ chốt, danh mục dự án tiêu biểu"
+  ]
+}
