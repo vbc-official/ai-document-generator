@@ -1,12 +1,13 @@
 # AI Document Generator
 
-> **Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu.** - Dành cho **Nhân viên hành chính** | Phân nhóm: **Ưu tiên #6 (AI PDF & Documents)** | Danh mục: `Popular, Documents, Business`
+> **EN:** Generate contracts, quotes, and forms from templates | **VI:** Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu
+> **Target Users / Đối tượng:** Admin Staff / Nhân viên hành chính | **Group:** Priority #6 (AI PDF & Documents) | **Categories:** `Popular, Documents, Business`
 
-Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu.
+Generate contracts, quotes, and forms from templates. Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - **Soạn thảo hợp đồng thương mại**: Hợp đồng dịch vụ, hợp đồng mua bán hàng hóa, hợp đồng nguyên tắc, phụ lục gia hạn hoặc điều chỉnh đơn giá.
 - **Tạo chứng từ giao dịch & nội bộ**: Báo giá (Quotation), Biên bản nghiệm thu & thanh lý hợp đồng, Giấy ủy quyền, Công văn, Quyết định hành chính.
@@ -14,7 +15,7 @@ Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu.
 - **Chuẩn hóa biểu mẫu trộn thư (Mail-Merge)**: Chuyển văn bản mẫu có sẵn thành template gắn biến `{{ten_ben_a}}`, `{{mst}}`, `{{ngay_ky}}` kèm bảng ánh xạ dữ liệu Excel/CSV.
 - **Rà soát thiếu sót điều khoản**: Kiểm tra một dự thảo hợp đồng xem đã đủ các điều khoản bảo vệ quyền lợi (thanh toán, bảo mật, phạt vi phạm, bất khả kháng) hay chưa.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Xác định loại văn bản & Vai trò pháp lý
 2. Thu thập dữ liệu & Chuẩn hóa biến `{{placeholder}}`
@@ -23,30 +24,30 @@ Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu.
 5. Ma trận biểu mẫu doanh nghiệp phổ biến (Document Matrix)
 6. Quy tắc chuẩn hóa số, tiền tệ & Mail-Merge
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-document-generator/SKILL.md](./skills/ai-document-generator/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-document-generator/references/templates.md](./skills/ai-document-generator/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-document-generator/SKILL.md](./skills/ai-document-generator/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-document-generator/references/templates.md](./skills/ai-document-generator/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-document-generator.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-document-generator/` vào:
+### Antigravity (Plugin)
+Copy `ai-document-generator/` into your plugins directory / Chép thư mục `ai-document-generator/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-document-generator\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-document-generator/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-document-generator/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-document-generator/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

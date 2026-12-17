@@ -14,6 +14,8 @@ metadata:
 
 # AI Document Generator
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng soạn thảo và chuẩn hóa văn bản hành chính - thương mại tiếng Việt từ biểu mẫu (template), hỗ trợ cú pháp biến `{{placeholder}}` để trộn thư hàng loạt (mail-merge), kèm danh mục kiểm tra điều khoản pháp lý cốt lõi giúp nhân viên hành chính giảm sai sót và tiết kiệm thời gian.
 
 ## Khi nào kích hoạt (When to Use)
