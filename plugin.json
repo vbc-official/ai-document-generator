@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-document-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Generate contracts, quotes, and forms from templates. Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu. Target: Admin Staff / Nhân viên hành chính.",
+  "description": "Generate contracts, quotes, and forms from templates | Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Soạn thảo hợp đồng thương mại: Hợp đồng dịch vụ, hợp đồng mua bán hàng hóa, hợp đồng nguyên tắc, phụ lục gia hạn hoặc điều chỉnh đơn giá",

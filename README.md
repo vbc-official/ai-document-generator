@@ -72,6 +72,14 @@ Khi soạn thảo hoặc xuất bản in văn bản hành chính, hợp đồng,
 
 Mẫu HTML/CSS in A4 chuẩn được đính kèm tại `templates/mau-van-ban-a4-nd30.html`.
 
+## English Overview & Agent Prompts
+
+- **Summary:** Generate contracts, quotes, and forms from templates
+- **Target Audience:** Admin Staff
+- **Operating Manual:** See [skills/ai-document-generator/SKILL.md](./skills/ai-document-generator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-document-generator to generate contracts, quotes, and forms from templates."*
+
 ---
 
 ## License / Giấy phép

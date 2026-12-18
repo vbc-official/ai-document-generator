@@ -1,7 +1,7 @@
 ---
 name: ai-document-generator
 description: >-
-  Use when applying AI Document Generator: Soạn thảo hợp đồng, báo giá, biên bản và hồ sơ hành chính tiếng Việt từ biểu mẫu chuẩn với biến {{placeholder}}, checklist điều khoản pháp lý và hỗ trợ trộn thư (mail-merge). Dùng khi cần tạo văn bản doanh nghiệp nhanh, chuẩn thể thức và đầy đủ ràng buộc pháp lý.
+  Use when you need to generate contracts, quotes, and forms from templates | Kích hoạt khi cần soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu.
 ---
 
 # AI Document Generator
