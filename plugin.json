@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-document-generator",
-  "homepage": "https://github.com/vbc-official/ai-document-generator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Generate contracts, quotes, and forms from templates. Soạn hợp đồng, báo giá và hồ sơ từ biểu mẫu. Target: Admin Staff / Nhân viên hành chính.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

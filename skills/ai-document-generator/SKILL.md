@@ -1,15 +1,7 @@
 ---
 name: ai-document-generator
-description: Soạn thảo hợp đồng, báo giá, biên bản và hồ sơ hành chính tiếng Việt từ biểu mẫu chuẩn với biến {{placeholder}}, checklist điều khoản pháp lý và hỗ trợ trộn thư (mail-merge). Dùng khi cần tạo văn bản doanh nghiệp nhanh, chuẩn thể thức và đầy đủ ràng buộc pháp lý.
-metadata:
-  code: "AI-18"
-  title: "AI Document Generator"
-  group: "Tiềm năng"
-  priority: 6
-  target_users: "Nhân viên hành chính"
-  score: 5
-  menu_categories: ["Popular", "Documents", "Business"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Document Generator: Soạn thảo hợp đồng, báo giá, biên bản và hồ sơ hành chính tiếng Việt từ biểu mẫu chuẩn với biến {{placeholder}}, checklist điều khoản pháp lý và hỗ trợ trộn thư (mail-merge). Dùng khi cần tạo văn bản doanh nghiệp nhanh, chuẩn thể thức và đầy đủ ràng buộc pháp lý.
 ---
 
 # AI Document Generator
